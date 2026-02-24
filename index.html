@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker</title>
+
+    <!-- tailwind + daisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <!-- header section -->
+    <section class="container mx-auto w-9/12">
+      <h1 class="text-2xl text-purple-500 font-bold py-6">
+        Job Application Tracker
+      </h1>
+      <div class="flex gap-3">
+        <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card-body">
+            <h2 class="">Total</h2>
+            <p class="total text-2xl font-bold">0</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card-body">
+            <h2 class="">Interview</h2>
+            <p class="interviewCount text-2xl font-bold text-green-600">0</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card-body">
+            <h2 class="">Rejected</h2>
+            <p class="rejectedCount text-2xl font-bold text-red-600">0</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- job item section -->
+    <section class="container w-9/12 mx-auto">
+      <div class="flex justify-between py-4">
+        <span>Avaiable Jobs</span>
+        <div>
+          <span class="rem-rej"></span><span class="total">0</span> Jobs
+        </div>
+      </div>
+      <div class="filter-buttons pb-4">
+        <button data-category="all" class="active btn btn-primary">All</button>
+        <button data-category="interview" class="btn btn-success">
+          Interview
+        </button>
+        <button data-category="rejected" class="btn btn-secondary">
+          Rejected
+        </button>
+      </div>
+
+      <!-- job items -->
+      <div class="all-jobs flex gap-4 flex-col mb-7">
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          data-category="interview"
+          class="job card w-full bg-base-100 card-full shadow-sm"
+        >
+          <div class="card-body">
+            <div>
+              <div class="flex justify-between">
+                <h2 class="card-title">Mobile First Corp</h2>
+                <div
+                  class="remove border-1 border-gray-300 py-[4px] px-[6px] rounded-[50%] cursor-pointer"
+                >
+                  <i class="fa-solid fa-trash-can text-gray-400"></i>
+                </div>
+              </div>
+              <p>React Native Developer</p>
+            </div>
+            <p class="py-2">Remote . Full-time . $130,000-$175,000</p>
+            <div class="jobStatus">
+              <button class="btn-status btn btn-soft uppercase">
+                Not Applied
+              </button>
+            </div>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum
+              quis quas quibusdam sequi, debitis a cupiditate esse in fugiat
+              odio!
+            </p>
+            <div class="card-actions pt-2">
+              <button
+                class="btn-interview btn btn-outline btn-success uppercase"
+              >
+                Interview
+              </button>
+              <button
+                class="btn-action btn btn-outline btn-secondary uppercase"
+              >
+                Rejected
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
